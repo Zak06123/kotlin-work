@@ -7,14 +7,14 @@ typealias Triangle = Triple<Double,Double,Double>
 
 // Add isValidTriangle() and triangleArea() functions here
 
-fun iaValidTriangle(triangle: Triangle): Boolean {
+fun isValidTriangle(triangle: Triangle): Boolean {
     val(a,b,c) = triangle
     return a < b + c  && b < a + c && c < a + b
 }
 
 fun triangleArea(triangle: Triangle): Double {
     val(a,b,c) = triangle
-    val s = sqrt((a+b+c)/2)
-    area = sqrt(s * (s - a) * (s - b) * (s - c))
+    val s = (a+b+c)/2
+    return sqrt(s * (s - a) * (s - b) * (s - c))
 }
 
