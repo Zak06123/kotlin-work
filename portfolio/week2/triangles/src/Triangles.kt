@@ -9,12 +9,15 @@ typealias Triangle = Triple<Double,Double,Double>
 
 fun isValidTriangle(triangle: Triangle): Boolean {
     val(a,b,c) = triangle
-    return a < b + c  && b < a + c && c < a + b //each side shorten than other added up
+    if (a < b + c  && b < a + c && c < a + b) {
+        return true
+    }
+    return false //each side shorten than other added up
 }
 
 fun triangleArea(triangle: Triangle): Double {
     val(a,b,c) = triangle
-    val s = (a+b+c)/2 //perimeter
+    val s = (a+b+c)/2 //sem-perimeter
     return sqrt(s * (s - a) * (s - b) * (s - c)) //area
 }
 
